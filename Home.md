@@ -1,12 +1,12 @@
 ````markdown
-📲 Installation Guide – crDroid 11.0 for Redmi Note 11 / 11 NFC (`spes`)
+📲 Installation Guide – crDroid 11.0 for Redmi Note 11 (spes)
 
 
 🛠️ Build Info
  
 > Build Type: Unofficial  
 > crDroid Version: 11.0  
-> Device: Xiaomi Redmi Note 11 / 11 NFC (`spes`, `spesn`)  
+> Device: Xiaomi Redmi Note 11 (spes)  
 > Maintainer: Jingexz01  
 > Build Date: 2025-06-24  
 
@@ -80,7 +80,6 @@ Factory reset → Format data → Type "yes"
 
 ## ℹ️ Notes
 
-* Works on both `spes` and `spesn` — **NFC may not be functional on `spesn`**
 * WFD/Miracast is not supported (blobs removed)
 * FM Radio may not work on all regional variants
 * Clean flash is **strongly recommended**
