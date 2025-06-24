@@ -1,42 +1,30 @@
 ````markdown
-## 📲 Installation Guide – crDroid 11.0 for Redmi Note 11 / 11 NFC (`spes`)
+📲 Installation Guide – crDroid 11.0 for Redmi Note 11 / 11 NFC (`spes`)
 
----
 
-> 🛠️ Build Info:  
-> **Build Type:** Unofficial  
-> **crDroid Version:** 11.0  
-> **Device:** Xiaomi Redmi Note 11 / 11 NFC (`spes`, `spesn`)  
-> **Maintainer:** Jingexz01  
-> **Build Date:** 2025-06-24  
+🛠️ Build Info
+ 
+> Build Type: Unofficial  
+> crDroid Version: 11.0  
+> Device: Xiaomi Redmi Note 11 / 11 NFC (`spes`, `spesn`)  
+> Maintainer: Jingexz01  
+> Build Date: 2025-06-24  
 
----
 
-## ⚠️ Disclaimer
+⚠️ Disclaimer
 
-> This is an **unofficial build** of crDroid.  
+> This is an unofficial build of crDroid.  
 > Flash at your own risk.  
-> I am **not responsible** for bricked devices, data loss, or any damage caused.
+> I am not responsible for bricked devices, data loss, or any damage caused.
 
----
 
-## ✅ Requirements
+✅ Requirements
 
 - Unlocked bootloader
 - Working USB connection + ADB/Fastboot
-- Compatible recovery (recommended: **crDroid Recovery**)
+- Compatible recovery (recommended: crDroid Recovery)
 - Clean data wipe (format `data`)
 - Basic flashing knowledge
-
----
-
-## 📁 Downloads
-
-| File                    | Link                                                                 |
-|-------------------------|----------------------------------------------------------------------|
-| 🔗 crDroid ROM Zip       | [Download crDroid-11.0-20250624-spes-UNOFFICIAL.zip](https://github.com/Jabul6969/Unoffical_Redmi_Note_11_crDroid/releases) |
-| 🧩 Recovery (Optional)   | [crDroid Recovery – spes](https://github.com/Jabul6969/Unoffical_Redmi_Note_11_crDroid/releases) |
-| 🅶 GApps (Optional)       | [NikGApps](https://nikgapps.com) / [MindTheGapps](https://mindthegapps.org) |
 ````
 ---
 
@@ -96,6 +84,16 @@ Factory reset → Format data → Type "yes"
 * WFD/Miracast is not supported (blobs removed)
 * FM Radio may not work on all regional variants
 * Clean flash is **strongly recommended**
+
+---
+
+## 📁 Downloads
+
+| File                    | Link                                                                 |
+|-------------------------|----------------------------------------------------------------------|
+| 🔗 crDroid ROM Zip       | [Download crDroid-11.0-20250624-spes-UNOFFICIAL.zip](https://github.com/Jabul6969/Unoffical_Redmi_Note_11_crDroid/releases) |
+| 🧩 Recovery (Optional)   | [crDroid Recovery – spes](https://github.com/Jabul6969/Unoffical_Redmi_Note_11_crDroid/releases) |
+| 🅶 GApps (Optional)       | [NikGApps](https://nikgapps.com) / [MindTheGapps](https://mindthegapps.org) |
 
 ---
 
