@@ -37,20 +37,19 @@
 | 🔗 crDroid ROM Zip       | [Download crDroid-11.0-20250624-spes-UNOFFICIAL.zip](https://github.com/Jabul6969/Unoffical_Redmi_Note_11_crDroid/releases) |
 | 🧩 Recovery (Optional)   | [crDroid Recovery – spes](https://github.com/Jabul6969/Unoffical_Redmi_Note_11_crDroid/releases) |
 | 🅶 GApps (Optional)       | [NikGApps](https://nikgapps.com) / [MindTheGapps](https://mindthegapps.org) |
-
+````
 ---
 
 ## 🧰 Flashing Instructions
 
----
 
 ### Step 1: Flash Recovery
 Boot into **Fastboot Mode** (`Power + Volume Down`) and flash crDroid Recovery:
 
-```bash
+```
 fastboot flash recovery crdroid-recovery-spes.img
 fastboot reboot recovery
-````
+```
 
 ---
 
@@ -103,7 +102,3 @@ Factory reset → Format data → Type "yes"
 ## 🙋 Support
 
 Need help? Open an issue on github.
-
-```
-
----
